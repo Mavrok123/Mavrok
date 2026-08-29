@@ -8,3 +8,7 @@ build/
 *.key
 aws.config.js
 .aws/
+__pycache__/
+*.pyc
+Scrapper Agents/mavrokifscascraper/mavrok-ifsca-scraper/ifsca_snapshot.json
+Scrapper Agents/mavrokifscascraper/mavrok-ifsca-scraper/state/circular_latest.json
